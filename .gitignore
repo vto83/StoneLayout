@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.tsp
+*.rar
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.bmp
+calibration.json
